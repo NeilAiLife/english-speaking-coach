@@ -1,0 +1,9 @@
+# Personal daily recaps (keep only the template in git)
+notes/recaps/*.md
+!notes/recaps/_template.md
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
