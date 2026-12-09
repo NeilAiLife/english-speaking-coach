@@ -1,5 +1,7 @@
 # English Speaking Coach Skill
 
+**English** | [简体中文](./README.zh-CN.md)
+
 A portable, cross-agent AI skill for structured daily English speaking practice — progressing from mute English to fluent real-world communication and IELTS Speaking Band 7.
 
 Compatible with **Antigravity**, **Codex**, **Claude Code**, and any AI agent supporting the standard `SKILL.md` format.
@@ -22,17 +24,21 @@ Compatible with **Antigravity**, **Codex**, **Claude Code**, and any AI agent su
 
 ```text
 english-speaking-coach/
-├── SKILL.md                    # Main cross-agent skill instructions
-├── README.md                   # Overview and installation guide
-├── .gitignore                  # Ignores personal daily recaps while keeping templates
+├── SKILL.md                        # Main cross-agent skill instructions (English)
+├── SKILL.zh-CN.md                  # Full Chinese edition of skill instructions
+├── README.md                       # Overview and installation guide (English)
+├── README.zh-CN.md                 # Overview and installation guide (Simplified Chinese)
+├── .gitignore                      # Ignores personal daily recaps while keeping templates
 ├── references/
-│   ├── prompts.md              # 5 ready-to-paste speaking practice prompt templates
-│   └── methodology.md          # Complete methodology, mobile workflow & input habits
+│   ├── prompts.md                  # 5 ready-to-paste speaking practice prompt templates (English)
+│   ├── prompts.zh-CN.md            # Chinese usage guide + 5 verbatim English prompts
+│   ├── methodology.md              # Complete methodology, mobile workflow & input habits (English)
+│   └── methodology.zh-CN.md        # Complete methodology, mobile workflow & input habits (Chinese)
 └── notes/
     ├── recaps/
-    │   └── _template.md        # Daily Pocket Recap template
-    ├── mistake-book.md         # Persistent mistake book template
-    └── phrase-bank.md          # Persistent native phrase bank template
+    │   └── _template.md            # Daily Pocket Recap template
+    ├── mistake-book.md             # Persistent mistake book template
+    └── phrase-bank.md              # Persistent native phrase bank template
 ```
 
 ## Installation (Cross-Agent)
